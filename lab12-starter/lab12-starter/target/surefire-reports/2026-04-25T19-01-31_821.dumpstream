@@ -1,0 +1,5 @@
+# Created at 2026-04-25T19:01:32.023
+Boot Manifest-JAR contains absolute paths in classpath 'D:\OneDrive\school\2\B\Buteelt\code\lab12-starter\lab12-starter\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
